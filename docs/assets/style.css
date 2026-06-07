@@ -1,0 +1,148 @@
+/* Caring Compass — warm, accessible, conversion-friendly theme.
+   Larger base font + high contrast for an older / caregiver audience. */
+:root {
+  --teal: #0f6e6e;
+  --teal-dark: #0a5151;
+  --amber: #e08a1e;
+  --amber-dark: #c5760f;
+  --ink: #1f2933;
+  --body: #36434f;
+  --muted: #647483;
+  --bg: #fbf8f3;
+  --card: #ffffff;
+  --line: #e6ddcf;
+  --soft: #f3ede2;
+  --radius: 14px;
+  --wrap: 1080px;
+  --shadow: 0 6px 24px rgba(15, 110, 110, 0.08);
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: "Georgia", "Iowan Old Style", serif;
+  font-size: 19px;
+  line-height: 1.7;
+  color: var(--body);
+  background: var(--bg);
+}
+h1, h2, h3, h4, .brand-text, .btn, .site-nav, .eyebrow, .card-cat, .chip {
+  font-family: "Helvetica Neue", Arial, system-ui, sans-serif;
+}
+h1, h2, h3, h4 { color: var(--ink); line-height: 1.25; }
+h1 { font-size: 2.3rem; margin: 0 0 .5em; }
+h2 { font-size: 1.7rem; margin: 1.8em 0 .5em; }
+h3 { font-size: 1.3rem; margin: 1.6em 0 .4em; }
+a { color: var(--teal); }
+.post-body a { text-decoration: underline; }
+img { max-width: 100%; height: auto; }
+.wrap { max-width: var(--wrap); margin: 0 auto; padding: 0 20px; }
+
+.skip-link {
+  position: absolute; left: -999px;
+  background: var(--ink); color: #fff; padding: 10px 16px; z-index: 100;
+}
+.skip-link:focus { left: 12px; top: 12px; }
+
+/* Header */
+.site-header { background: var(--card); border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 50; }
+.header-inner { display: flex; align-items: center; justify-content: space-between; height: 72px; }
+.brand { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+.brand-mark { font-size: 1.6rem; }
+.brand-text { font-size: 1.35rem; font-weight: 800; color: var(--teal); letter-spacing: -.3px; }
+.site-nav { display: flex; gap: 22px; }
+.site-nav a { color: var(--ink); text-decoration: none; font-weight: 600; font-size: 1rem; }
+.site-nav a:hover, .site-nav a.active { color: var(--teal); }
+.nav-toggle, .nav-toggle-label { display: none; }
+
+.disclosure-bar { background: var(--soft); color: var(--muted); font-size: .82rem; text-align: center; padding: 7px 0; font-family: Arial, sans-serif; }
+.disclosure-bar a { color: var(--teal-dark); }
+
+/* Hero */
+.hero { background: linear-gradient(160deg, #0f6e6e 0%, #0a5151 100%); color: #fff; padding: 64px 0 72px; }
+.hero h1 { color: #fff; font-size: 2.6rem; max-width: 18ch; }
+.hero .eyebrow { color: #bfe6e2; text-transform: uppercase; letter-spacing: 2px; font-size: .8rem; font-weight: 700; margin: 0 0 14px; }
+.hero-sub { font-size: 1.18rem; max-width: 60ch; color: #e8f3f1; }
+.eyebrow { font-family: Arial, sans-serif; }
+
+/* Buttons */
+.btn {
+  display: inline-block; background: var(--amber); color: #fff !important;
+  text-decoration: none !important; font-weight: 700; padding: 13px 26px;
+  border-radius: 999px; box-shadow: 0 4px 14px rgba(224,138,30,.35);
+  transition: transform .12s ease, background .12s ease;
+}
+.btn:hover { background: var(--amber-dark); transform: translateY(-1px); }
+.btn-lg { font-size: 1.1rem; padding: 16px 34px; margin-top: 10px; }
+.cta { text-align: center; margin: 28px 0; }
+
+/* Chips / categories */
+.chips { display: flex; flex-wrap: wrap; gap: 10px; margin: 36px 0 8px; }
+.chip { background: var(--card); border: 1px solid var(--line); border-radius: 999px; padding: 8px 16px; text-decoration: none; color: var(--ink); font-size: .92rem; font-weight: 600; }
+.chip:hover { border-color: var(--teal); color: var(--teal); }
+
+/* Cards */
+.section-title { margin: 40px 0 20px; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 22px; margin-bottom: 60px; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); transition: transform .14s ease, box-shadow .14s ease; }
+.card:hover { transform: translateY(-3px); box-shadow: 0 12px 30px rgba(15,110,110,.14); }
+.card-link { display: block; padding: 22px; text-decoration: none; color: var(--body); }
+.card h3 { margin: 8px 0 8px; color: var(--ink); }
+.card p { margin: 0 0 14px; font-size: .98rem; color: var(--body); }
+.card-cat { display: inline-block; background: var(--soft); color: var(--teal-dark); font-family: Arial, sans-serif; font-size: .72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; padding: 4px 10px; border-radius: 6px; }
+.card-more { font-family: Arial, sans-serif; font-weight: 700; color: var(--amber-dark); font-size: .92rem; }
+
+/* Post */
+.post { padding: 36px 20px 60px; max-width: 760px; }
+.breadcrumb { font-family: Arial, sans-serif; font-size: .85rem; color: var(--muted); margin-bottom: 18px; }
+.breadcrumb a { color: var(--teal); text-decoration: none; }
+.post-header h1 { margin-top: .2em; }
+.post-meta { font-family: Arial, sans-serif; color: var(--muted); font-size: .9rem; }
+.post-body { font-size: 1.12rem; }
+.post-body h2 { border-bottom: 2px solid var(--soft); padding-bottom: 6px; }
+.post-body ul, .post-body ol { padding-left: 1.3em; }
+.post-body li { margin: .4em 0; }
+.post-body blockquote { border-left: 4px solid var(--teal); background: var(--soft); margin: 1.4em 0; padding: 2px 20px; border-radius: 0 8px 8px 0; color: var(--ink); }
+
+/* Tables (comparison charts convert well) */
+.post-body table { width: 100%; border-collapse: collapse; margin: 1.6em 0; font-family: Arial, sans-serif; font-size: .98rem; box-shadow: var(--shadow); border-radius: 10px; overflow: hidden; }
+.post-body th { background: var(--teal); color: #fff; text-align: left; padding: 12px 14px; }
+.post-body td { padding: 12px 14px; border-bottom: 1px solid var(--line); background: var(--card); }
+.post-body tr:nth-child(even) td { background: #fcfaf6; }
+
+/* TOC */
+.toc { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 8px 18px; margin: 24px 0; font-family: Arial, sans-serif; }
+.toc summary { font-weight: 700; cursor: pointer; padding: 8px 0; color: var(--ink); }
+.toc ul { margin: 6px 0 12px; }
+.toc a { text-decoration: none; }
+
+/* Affiliate disclosure box */
+.disclosure { background: #fff8ec; border: 1px solid #f3dcae; border-left: 4px solid var(--amber); border-radius: 8px; padding: 12px 18px; font-family: Arial, sans-serif; font-size: .92rem; color: #6b5836; margin: 22px 0; }
+.disclosure a { color: var(--amber-dark); }
+
+/* Top-pick card */
+.pick { position: relative; background: var(--card); border: 2px solid var(--teal); border-radius: var(--radius); padding: 26px 24px 24px; margin: 28px 0; box-shadow: var(--shadow); text-align: center; }
+.pick-badge { position: absolute; top: -14px; left: 50%; transform: translateX(-50%); background: var(--teal); color: #fff; font-family: Arial, sans-serif; font-size: .72rem; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; padding: 5px 14px; border-radius: 999px; }
+.pick-title { margin: 6px 0 4px; }
+.pick-tagline { color: var(--muted); margin: 0 0 16px; font-family: Arial, sans-serif; }
+
+/* Footer */
+.site-footer { background: var(--ink); color: #c9d3dc; margin-top: 40px; padding: 48px 0 24px; font-family: Arial, sans-serif; font-size: .95rem; }
+.footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 30px; }
+.site-footer h4 { color: #fff; margin: 0 0 12px; font-size: 1rem; }
+.site-footer a { display: block; color: #c9d3dc; text-decoration: none; margin: 6px 0; }
+.site-footer a:hover { color: #fff; }
+.site-footer .brand-text { color: #fff; }
+.footer-legal { border-top: 1px solid #34424f; margin-top: 30px; padding-top: 18px; font-size: .82rem; color: #8b99a6; }
+
+/* Responsive */
+@media (max-width: 720px) {
+  body { font-size: 18px; }
+  h1 { font-size: 1.9rem; }
+  .hero h1 { font-size: 2rem; }
+  .nav-toggle-label { display: block; font-size: 1.6rem; cursor: pointer; color: var(--ink); }
+  .site-nav { display: none; position: absolute; top: 72px; left: 0; right: 0; background: var(--card); flex-direction: column; gap: 0; padding: 8px 20px 16px; border-bottom: 1px solid var(--line); box-shadow: var(--shadow); }
+  .site-nav a { padding: 12px 0; border-bottom: 1px solid var(--soft); }
+  .nav-toggle:checked ~ .site-nav { display: flex; }
+  .footer-grid { grid-template-columns: 1fr; gap: 24px; }
+}

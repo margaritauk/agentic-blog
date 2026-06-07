@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://caringcompass.example.com/sitemap.xml

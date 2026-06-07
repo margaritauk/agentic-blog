@@ -1,0 +1,8 @@
+# Optional: one-click deploy on Netlify (free tier works great).
+# Connect this repo in Netlify and it will build with these settings.
+[build]
+  publish = "docs"
+  command = "pip install -r requirements.txt && python build.py"
+
+[build.environment]
+  PYTHON_VERSION = "3.12"
