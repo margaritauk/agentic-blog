@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Checkout — Pawsome Pantry</title>
+  <meta name="description" content="Demo checkout for Pawsome Pantry. No real payment is processed." />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <header class="site-header" data-site-header></header>
+
+  <main class="page">
+    <div class="container">
+      <h1 class="page__title">Checkout</h1>
+
+      <p class="demo-banner" role="note">
+        🧪 DEMO checkout — this is a simulation. No real payment is taken and
+        no information is sent anywhere.
+      </p>
+
+      <div class="empty-state" data-checkout-empty hidden>
+        <span class="empty-state__emoji" role="img" aria-label="Empty bowl">🥣</span>
+        <h2>Your cart is empty</h2>
+        <p>Add some items before checking out.</p>
+        <p><a class="btn btn--primary" href="products.html">Shop the catalog</a></p>
+      </div>
+
+      <div class="checkout-layout" data-checkout-section hidden>
+        <section class="card" aria-label="Shipping details">
+          <h2>Your details</h2>
+          <form data-checkout-form novalidate>
+            <div class="form-field">
+              <label for="name">Full name <span class="req" aria-hidden="true">*</span></label>
+              <input class="input" type="text" id="name" name="name" autocomplete="name" required />
+              <span class="field-error" data-error-for="name" aria-live="polite"></span>
+            </div>
+
+            <div class="form-field">
+              <label for="email">Email <span class="req" aria-hidden="true">*</span></label>
+              <input class="input" type="email" id="email" name="email" autocomplete="email" required />
+              <span class="field-error" data-error-for="email" aria-live="polite"></span>
+            </div>
+
+            <div class="form-field">
+              <label for="address">Shipping address <span class="req" aria-hidden="true">*</span></label>
+              <textarea class="input" id="address" name="address" rows="3" autocomplete="street-address" required></textarea>
+              <span class="field-error" data-error-for="address" aria-live="polite"></span>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--block">Place demo order</button>
+          </form>
+        </section>
+
+        <aside class="card" aria-label="Order summary">
+          <h2>Order summary</h2>
+          <ul class="order-summary__list" data-summary-list></ul>
+          <div class="order-summary__total">
+            <span>Total</span>
+            <span data-summary-total>$0.00</span>
+          </div>
+        </aside>
+      </div>
+
+      <div class="confirmation" data-confirmation hidden tabindex="-1">
+        <span class="confirmation__emoji" role="img" aria-label="Party">🎉</span>
+        <h2>Thank you, <span data-confirm-name></span>!</h2>
+        <p>Your demo order has been placed. Your reference number is:</p>
+        <p class="confirmation__ref" data-order-ref></p>
+        <p>No payment was charged — this is a demonstration store.</p>
+        <p>
+          <a class="btn btn--primary" href="products.html">Continue shopping</a>
+          <a class="btn btn--ghost" href="index.html">Back to home</a>
+        </p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer" data-site-footer></footer>
+
+  <script src="assets/js/products.js"></script>
+  <script src="assets/js/cart.js"></script>
+  <script src="assets/js/ui.js"></script>
+  <script src="assets/js/checkout.js"></script>
+</body>
+</html>

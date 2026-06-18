@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Catalog — Pawsome Pantry</title>
+  <meta name="description" content="Browse all dog and cat food at Pawsome Pantry. Search, filter by species and category, and sort by price or name." />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <header class="site-header" data-site-header></header>
+
+  <main class="page">
+    <div class="container">
+      <h1 class="page__title">Catalog</h1>
+      <p class="lead">Find the perfect meal for your dog or cat.</p>
+
+      <form class="toolbar" role="search" aria-label="Product filters" onsubmit="return false">
+        <div class="field">
+          <label class="field__label" for="search">Search</label>
+          <input
+            class="input"
+            type="search"
+            id="search"
+            data-search
+            placeholder="Search by name or description…"
+            autocomplete="off"
+          />
+        </div>
+
+        <div class="toolbar__row">
+          <fieldset class="field" style="border:0;margin:0;padding:0;">
+            <legend class="field__label">Species</legend>
+            <div class="filter-group">
+              <label><input type="checkbox" value="dog" data-filter-species /> Dog</label>
+              <label><input type="checkbox" value="cat" data-filter-species /> Cat</label>
+            </div>
+          </fieldset>
+
+          <fieldset class="field" style="border:0;margin:0;padding:0;">
+            <legend class="field__label">Category</legend>
+            <div class="filter-group">
+              <label><input type="checkbox" value="dry" data-filter-category /> Dry</label>
+              <label><input type="checkbox" value="wet" data-filter-category /> Wet</label>
+              <label><input type="checkbox" value="treats" data-filter-category /> Treats</label>
+            </div>
+          </fieldset>
+        </div>
+
+        <div class="toolbar__actions">
+          <div class="field" style="min-width:200px;">
+            <label class="field__label" for="sort">Sort by</label>
+            <select class="select" id="sort" data-sort>
+              <option value="name-asc">Name (A–Z)</option>
+              <option value="name-desc">Name (Z–A)</option>
+              <option value="price-asc">Price (low to high)</option>
+              <option value="price-desc">Price (high to low)</option>
+            </select>
+          </div>
+          <button type="button" class="btn btn--ghost" data-clear-filters>Clear filters</button>
+        </div>
+      </form>
+
+      <p class="results-count" data-results-count aria-live="polite"></p>
+
+      <div class="product-grid" data-product-grid></div>
+
+      <div class="no-results" data-no-results hidden>
+        <p><strong>No products match your search.</strong></p>
+        <p>Try a different keyword or clear the filters.</p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer" data-site-footer></footer>
+
+  <script src="assets/js/products.js"></script>
+  <script src="assets/js/cart.js"></script>
+  <script src="assets/js/ui.js"></script>
+  <script src="assets/js/catalog.js"></script>
+</body>
+</html>

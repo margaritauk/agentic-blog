@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Product — Pawsome Pantry</title>
+  <meta name="description" content="Product details at Pawsome Pantry." />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <header class="site-header" data-site-header></header>
+
+  <main class="page">
+    <div class="container">
+      <a class="back-link" href="products.html">&larr; Back to catalog</a>
+
+      <div class="detail" data-detail hidden>
+        <div class="detail__media" data-media role="img" aria-label="Product placeholder image">
+          <span data-emoji></span>
+        </div>
+        <div>
+          <h1 class="detail__title" data-name></h1>
+          <p class="detail__price" data-price></p>
+          <div class="detail__tags">
+            <span class="tag tag--species" data-species></span>
+            <span class="tag tag--category" data-category></span>
+          </div>
+          <p class="detail__meta">Net weight: <span data-weight></span></p>
+          <p class="detail__desc" data-desc></p>
+
+          <div class="detail__actions">
+            <div class="qty">
+              <button type="button" class="qty__btn" data-qty-dec aria-label="Decrease quantity">&minus;</button>
+              <input
+                class="qty__input"
+                type="number"
+                min="1"
+                step="1"
+                value="1"
+                data-qty-input
+                aria-label="Quantity"
+              />
+              <button type="button" class="qty__btn" data-qty-inc aria-label="Increase quantity">+</button>
+            </div>
+            <button type="button" class="btn btn--primary" data-add>Add to cart</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="empty-state" data-not-found hidden>
+        <span class="empty-state__emoji" role="img" aria-label="Confused face">🙀</span>
+        <h1>Product not found</h1>
+        <p>We couldn't find that product. It may have been removed or the link is incorrect.</p>
+        <p><a class="btn btn--primary" href="products.html">Browse the catalog</a></p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer" data-site-footer></footer>
+
+  <script src="assets/js/products.js"></script>
+  <script src="assets/js/cart.js"></script>
+  <script src="assets/js/ui.js"></script>
+  <script src="assets/js/product.js"></script>
+</body>
+</html>

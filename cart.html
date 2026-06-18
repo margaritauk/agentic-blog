@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Cart — Pawsome Pantry</title>
+  <meta name="description" content="Review the items in your Pawsome Pantry cart." />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <header class="site-header" data-site-header></header>
+
+  <main class="page">
+    <div class="container">
+      <h1 class="page__title">Your cart</h1>
+
+      <div class="cart-layout">
+        <div>
+          <ul class="cart-items" data-cart-list aria-live="polite"></ul>
+
+          <div class="empty-state" data-cart-empty hidden>
+            <span class="empty-state__emoji" role="img" aria-label="Empty bowl">🥣</span>
+            <h2>Your cart is empty</h2>
+            <p>Browse our food and treats to get started.</p>
+            <p><a class="btn btn--primary" href="products.html">Shop the catalog</a></p>
+          </div>
+        </div>
+
+        <aside class="cart-summary" data-cart-summary hidden aria-label="Order summary">
+          <h2>Summary</h2>
+          <div class="cart-summary__row">
+            <span>Items</span>
+            <span data-cart-summary-count>0 items</span>
+          </div>
+          <div class="cart-summary__row cart-summary__total">
+            <span>Total</span>
+            <span data-cart-total>$0.00</span>
+          </div>
+          <button
+            type="button"
+            class="btn btn--primary btn--block"
+            data-checkout-btn
+          >Proceed to checkout</button>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer" data-site-footer></footer>
+
+  <script src="assets/js/products.js"></script>
+  <script src="assets/js/cart.js"></script>
+  <script src="assets/js/ui.js"></script>
+  <script src="assets/js/cartPage.js"></script>
+</body>
+</html>
