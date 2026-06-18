@@ -24,6 +24,13 @@
   box-sizing: border-box;
 }
 
+/* Ensure the [hidden] attribute always wins over component display rules
+ * (e.g. .detail { display: grid }), which otherwise beat the UA default on a
+ * specificity tie since author origin outranks UA origin. */
+[hidden] {
+  display: none !important;
+}
+
 html {
   -webkit-text-size-adjust: 100%;
 }
